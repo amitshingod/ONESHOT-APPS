@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/local.properties
+*.apk
+*.aab
+*.tsbuildinfo
+
+# Local storage & logs
+backend/storage/
+backend/models_cache/
+*.log
+.DS_Store
+
+# Environment files
+.env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Test artifacts
+.pytest_cache/
+frontend/test-results/
+frontend/playwright-report/
+coverage/
